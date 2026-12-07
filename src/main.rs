@@ -27,7 +27,7 @@ fn main() -> Result<()> {
         );
 
         terminal.draw(|frame| {
-            let full_area = frame.size();
+            let full_area = frame.area();
 
             let mouse_area = Rect::new(mouse_column, mouse_row, 1, 1);
 
